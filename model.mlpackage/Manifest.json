@@ -1,0 +1,10 @@
+{
+    "fileFormatVersion": "1.0.0",
+    "itemInfoEntries": {
+        "Data/com.apple.CoreML/model.mlmodel": {
+            "author": "Antigravity",
+            "description": "CoreML model weights",
+            "name": "model.mlmodel"
+        }
+    }
+}
